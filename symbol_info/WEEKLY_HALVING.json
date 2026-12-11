@@ -1,0 +1,8 @@
+{
+  "symbol": ["WEEKLY_HALVING"],
+  "description": ["War Room L10 Weekly Halving Split (32 = 3|2, 23 = 2|3)"],
+  "pricescale": [1],
+  "minmov": [1],
+  "timezone": ["America/New_York"],
+  "session": ["24x7"]
+}
